@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#ffffff" />
-  <meta name="description" content="Wilwigo helps friends share travel plans, see when their cities overlap, and turn those overlaps into chances to meet." />
+  <meta name="description" content="Plan trips, see where friends are traveling, and find out when you’ll be in the same city." />
   <title>Wilwigo | Where your plans meet your people</title>
   <style>
     :root {
@@ -171,6 +171,8 @@
       display: block;
       width: 100%;
       height: auto;
+      border: clamp(3px, .5vw, 6px) solid #172432;
+      border-radius: clamp(13px, 2vw, 26px);
       filter: drop-shadow(0 20px 34px rgba(31, 79, 120, .18));
     }
     .product-screen:first-child { transform: translateY(-18px); }
@@ -393,16 +395,16 @@
         <div>
           <div class="eyebrow" data-capacity-eyebrow>Early access is live</div>
           <h1>Where your plans meet your people.</h1>
-          <p class="hero-copy">Add your trips, see when friends will be in the same city, and turn overlapping plans into chances to meet.</p>
+          <p class="hero-copy">Plan a trip, see where your friends are headed, and find out when you’ll be in the same city.</p>
           <div class="hero-actions">
             <a class="button button-primary" data-capacity-cta href="https://wilwigo--first-tester-alpha.expo.app/" rel="noopener">Join early access</a>
           </div>
         </div>
 
-        <div class="product-stage" aria-label="Real Wilwigo product screens showing Events and the Trip planner">
+        <div class="product-stage" aria-label="Wilwigo Android previews">
           <div class="product-screens">
-            <img class="product-screen" src="assets/wilwigo-events-clean.webp" width="520" height="1055" alt="Wilwigo Events screen showing a Mexico City trip, friends nearby, and friends' travel activity" decoding="async" />
-            <img class="product-screen" src="assets/wilwigo-trips-clean.webp" width="520" height="1055" alt="Wilwigo Trip planner and My trips screen showing confirmed and private travel plans" decoding="async" />
+            <img class="product-screen" src="assets/wilwigo-events-clean.webp?v=2" width="720" height="1280" alt="Events screen showing an upcoming Montreal trip and friends traveling today" decoding="async" />
+            <img class="product-screen" src="assets/wilwigo-trips-clean.webp?v=2" width="720" height="1280" alt="Trip planner with a destination search and planned trips to Montreal and Santiago" decoding="async" />
           </div>
         </div>
       </section>
@@ -412,9 +414,9 @@
   <section class="section" id="product">
     <div class="shell">
       <div class="section-heading">
-        <div class="eyebrow">A social map of possibilities</div>
-        <h2>Share your plans with your friends.</h2>
-        <p>Start planning early by letting your friends know your plans in advance, and get reminders about theirs. Wilwigo does not track your live GPS location.</p>
+        <div class="eyebrow">Trips, overlaps, and friends</div>
+        <h2>Make plans around your friends’ trips.</h2>
+        <p>See who’s traveling today, who’s already away, and what trips are coming up.</p>
       </div>
 
       <div class="feature-grid">
@@ -426,12 +428,12 @@
         <article class="feature-card">
           <div class="feature-number">02</div>
           <h3>Spot the overlap</h3>
-          <p>Wilwigo brings overlapping city plans together so a coincidence can become dinner, a visit, a weekend plan, or simply a useful heads-up.</p>
+          <p>See when your trip dates overlap with a friend’s in the same city, so you can make time to meet.</p>
         </article>
         <article class="feature-card">
           <div class="feature-number">03</div>
-          <h3>Keep it in your circle</h3>
-          <p>Your friends, trips, Passport and activity stay focused on the people and plans that matter to you, with clear visibility controls.</p>
+          <h3>Find and invite friends</h3>
+          <p>Find people you know, send friend requests, or invite them to Wilwigo from your Passport.</p>
         </article>
       </div>
     </div>
@@ -441,9 +443,9 @@
     <div class="shell">
       <div class="founder-wrap">
         <div>
-          <div class="eyebrow">Founding Testers · First 100</div>
+          <div class="eyebrow">Founding Testers</div>
           <h2>Help shape Wilwigo while the circle is still small.</h2>
-          <p>We are starting with a small cohort before recruiting more broadly. Founding Testers use the same Wilwigo we are building toward wider release, and their real-world feedback helps us decide what to refine next.</p>
+          <p>Try Wilwigo with your friends and tell us what would make it easier to plan trips and meet up.</p>
         </div>
         <div class="founder-list" aria-label="Founding Tester participation">
           <div class="founder-item">Use Wilwigo before broader public availability.</div>
@@ -457,9 +459,9 @@
   <section class="section">
     <div class="shell apps-grid">
       <div class="apps-copy">
-        <div class="eyebrow">Web now · native next</div>
-        <h2>Wilwigo is already here.</h2>
-        <p>Early access runs on the web today. Native iPhone and Android apps are in development.</p>
+        <div class="eyebrow">Availability</div>
+        <h2>Use Wilwigo on the web.</h2>
+        <p>Android is in internal testing on Google Play. The iPhone app is in development.</p>
       </div>
       <div class="platform-card" aria-label="Wilwigo platforms">
         <div class="platform-row">
@@ -473,7 +475,7 @@
               <div class="platform-label">App Store</div>
             </div>
           </div>
-          <div class="platform" aria-label="Google Play app in development" title="Google Play app in development">
+          <div class="platform" aria-label="Android app in internal testing on Google Play" title="Android app in internal testing on Google Play">
             <div>
               <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
                 <path d="M12 8 37 24 12 40Z"></path>
@@ -503,7 +505,7 @@
     <div class="shell final-cta">
       <div class="eyebrow">Early access</div>
       <h2>Put your next trip on the map.</h2>
-      <p>Join the first Wilwigo cohort, add a real plan, and see what becomes possible when your friends do the same.</p>
+      <p>Add your next trip, invite a friend, and see where your plans overlap.</p>
       <a class="button button-primary" data-capacity-cta href="https://wilwigo--first-tester-alpha.expo.app/" rel="noopener">Join early access</a>
     </div>
   </section>
@@ -513,7 +515,7 @@
       <div class="waitlist-wrap">
         <div class="eyebrow">Early access</div>
         <h2 id="waitlist-title">Early access is full for now.</h2>
-        <p>Wilwigo is currently limited to its first 100 testers. Join the waitlist and we’ll email you when we can offer you access.</p>
+        <p>Join the waitlist and we’ll email you when we can offer you access.</p>
         <form class="waitlist-form" data-waitlist-form novalidate>
           <label class="sr-only" for="waitlist-email">Email address</label>
           <input class="waitlist-field" id="waitlist-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="Email address" required />
