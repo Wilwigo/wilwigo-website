@@ -172,40 +172,75 @@
       display: grid;
       place-items: center;
       width: 100%;
-      /* Pixel 2 body proportions suit the 16:9 Android screenshots. */
-      aspect-ratio: 697 / 1457;
-      border: 1px solid #53616e;
-      border-radius: 8% / 3.8%;
-      background: linear-gradient(155deg, #19232d, #090d13 55%, #121a24);
-      box-shadow: inset 0 0 0 2px #283541, inset 0 0 0 4px #121922,
+      /* Pixel 8 body: 70.8 mm wide by 150.5 mm tall. */
+      aspect-ratio: 708 / 1505;
+      border: 1px solid #626c77;
+      border-radius: 13.5% / 6.35%;
+      background: linear-gradient(150deg, #2a3038, #090c11 45%, #191f27);
+      box-shadow: inset 0 0 0 1px #303842, inset 0 0 0 3px #11151b,
         0 20px 34px rgba(31, 79, 120, .18);
     }
     .product-phone::before, .product-phone::after {
       content: "";
       position: absolute;
-      top: 5%;
-      transform: translate(-50%, -50%);
+      left: 100%;
+      width: 1.6%;
+      border-radius: 0 2px 2px 0;
+      background: #343d48;
+    }
+    .product-phone::before { top: 23%; height: 5%; }
+    .product-phone::after { top: 31%; height: 10%; }
+    .product-display {
+      position: relative;
+      overflow: hidden;
+      width: 92%;
+      aspect-ratio: 9 / 20;
+      border-radius: 11% / 4.95%;
+      background: #fdfafe;
+      box-shadow: 0 0 0 1px #080b10;
+    }
+    .product-display--events { background: #f0f6fb; }
+    .product-display::before, .product-display::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      z-index: 1;
+      transform: translateX(-50%);
       border-radius: 999px;
     }
-    .product-phone::before {
-      left: 50%;
-      width: 14%;
-      height: 1%;
-      background: #2b3642;
-      box-shadow: inset 0 1px 2px #080d13;
-    }
-    .product-phone::after {
-      left: 63%;
-      width: 2.8%;
+    .product-display::before {
+      top: 1.5%;
+      width: 3.8%;
       aspect-ratio: 1 / 1;
-      background: radial-gradient(circle, #536c82 10%, #1a2a39 40%, #0a121b 60%);
-      box-shadow: 0 0 0 1px #2b3642;
+      background: radial-gradient(circle, #182333 18%, #080b11 47%, #05070a 69%);
+    }
+    .product-display::after {
+      bottom: 1%;
+      width: 30%;
+      height: .43%;
+      min-height: 2px;
+      background: #21262e;
     }
     .product-screen {
       display: block;
-      width: 94%;
+      width: 100%;
       height: auto;
-      border-radius: 2px;
+      /* Blend into the extended background above the old system navigation strip. */
+      mask-image: linear-gradient(#000 93.75%, transparent 94.53%);
+    }
+    .product-display--events .product-screen {
+      /* Leave the last trip card in place and move the floating filter down. */
+      clip-path: polygon(0 0, 100% 0, 100% 84%, 81% 84%, 81% 100%, 0 100%);
+    }
+    .product-screen-filter {
+      position: absolute;
+      right: 2.22%;
+      bottom: 3.8%;
+      width: calc(100% / 6);
+      aspect-ratio: 1 / 1;
+      /* Show the original 120 × 120 px filter region from the 720 px-wide image. */
+      background: url("assets/wilwigo-events-clean.webp?v=2") 97.33% 93.62% / 600% auto no-repeat;
+      mask-image: radial-gradient(closest-side, #000 84%, transparent);
     }
     .product-phone:first-child { margin-bottom: 36px; }
     .product-phone:last-child { margin-top: 36px; }
@@ -436,10 +471,15 @@
         <div class="product-stage" aria-label="Wilwigo Android previews">
           <div class="product-screens">
             <div class="product-phone">
-              <img class="product-screen" src="assets/wilwigo-events-clean.webp?v=2" width="720" height="1280" alt="Events screen showing an upcoming Montreal trip and friends traveling today" decoding="async" />
+              <div class="product-display product-display--events">
+                <img class="product-screen" src="assets/wilwigo-events-clean.webp?v=2" width="720" height="1280" alt="Events screen showing an upcoming Montreal trip and friends traveling today" decoding="async" />
+                <span class="product-screen-filter" aria-hidden="true"></span>
+              </div>
             </div>
             <div class="product-phone">
-              <img class="product-screen" src="assets/wilwigo-trips-clean.webp?v=2" width="720" height="1280" alt="Trip planner with a destination search and planned trips to Montreal and Santiago" decoding="async" />
+              <div class="product-display">
+                <img class="product-screen" src="assets/wilwigo-trips-clean.webp?v=2" width="720" height="1280" alt="Trip planner with a destination search and planned trips to Montreal and Santiago" decoding="async" />
+              </div>
             </div>
           </div>
         </div>
